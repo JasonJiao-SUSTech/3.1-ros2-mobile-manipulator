@@ -1,1 +1,0 @@
-/home/jzc/proj_ws/src/src/final_assignment_moveit_config/launch/spawn_controllers.launch.py

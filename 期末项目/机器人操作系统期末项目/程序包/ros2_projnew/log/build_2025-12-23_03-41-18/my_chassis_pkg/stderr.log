@@ -1,6 +1,0 @@
-[31mCMake Error at cmake_install.cmake:56 (file):
-  file INSTALL cannot find
-  "/home/jzc/ros2_projnew/src/my_chassis_pkg/scripts/autonomous_grab.py": No
-  such file or directory.
-
-[0m
