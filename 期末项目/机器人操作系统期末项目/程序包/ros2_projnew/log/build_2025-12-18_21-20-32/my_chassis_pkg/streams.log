@@ -1,0 +1,50 @@
+[0.006s] Invoking command in '/home/jzc/ros2_projnew/build/my_chassis_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jzc/ros2_projnew/src/my_chassis_pkg -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/jzc/ros2_projnew/install/my_chassis_pkg
+[0.014s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.080s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.084s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.099s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.100s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.103s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.108s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.114s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.130s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.134s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.199s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.223s] -- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)
+[0.239s] -- Found xacro: 2.1.1 (/opt/ros/humble/share/xacro/cmake)
+[0.239s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.276s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.276s] -- Added test 'lint_cmake' to check CMake code style
+[0.276s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.277s] -- Added test 'xmllint' to check XML markup files
+[0.277s] -- Configuring done
+[0.280s] -- Generating done
+[0.281s] -- Build files have been written to: /home/jzc/ros2_projnew/build/my_chassis_pkg
+[0.287s] Invoked command in '/home/jzc/ros2_projnew/build/my_chassis_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jzc/ros2_projnew/src/my_chassis_pkg -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/jzc/ros2_projnew/install/my_chassis_pkg
+[0.288s] Invoking command in '/home/jzc/ros2_projnew/build/my_chassis_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jzc/ros2_projnew/build/my_chassis_pkg -- -j24 -l24
+[0.313s] Invoked command in '/home/jzc/ros2_projnew/build/my_chassis_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jzc/ros2_projnew/build/my_chassis_pkg -- -j24 -l24
+[0.319s] Invoking command in '/home/jzc/ros2_projnew/build/my_chassis_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jzc/ros2_projnew/build/my_chassis_pkg
+[0.323s] -- Install configuration: ""
+[0.323s] -- Execute custom install script
+[0.324s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/launch/display.launch.py
+[0.333s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/launch/gazebo.launch.py
+[0.339s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/urdf/my_robot.urdf.xacro
+[0.344s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/worlds/course_design.world
+[0.349s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/lib/my_chassis_pkg/autonomous_nav.py
+[0.354s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/lib/my_chassis_pkg/manual_control.py
+[0.359s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/ament_index/resource_index/package_run_dependencies/my_chassis_pkg
+[0.364s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/ament_index/resource_index/parent_prefix_path/my_chassis_pkg
+[0.370s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/environment/ament_prefix_path.sh
+[0.376s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/environment/ament_prefix_path.dsv
+[0.381s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/environment/path.sh
+[0.386s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/environment/path.dsv
+[0.391s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/local_setup.bash
+[0.397s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/local_setup.sh
+[0.403s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/local_setup.zsh
+[0.408s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/local_setup.dsv
+[0.413s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/package.dsv
+[0.419s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/ament_index/resource_index/packages/my_chassis_pkg
+[0.424s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/cmake/my_chassis_pkgConfig.cmake
+[0.433s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/cmake/my_chassis_pkgConfig-version.cmake
+[0.439s] -- Symlinking: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/package.xml
+[0.446s] Invoked command in '/home/jzc/ros2_projnew/build/my_chassis_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jzc/ros2_projnew/build/my_chassis_pkg

@@ -1,0 +1,27 @@
+# MoveIt 控制器管理器配置
+moveit_controller_manager: moveit_simple_controller_manager/MoveItSimpleControllerManager
+
+moveit_simple_controller_manager:
+  controller_names:
+    - arm_controller
+    - gripper_controller
+
+  arm_controller:
+    # 对应 ros2_controllers.yaml 中的控制器名称
+    action_ns: follow_joint_trajectory
+    type: FollowJointTrajectory
+    default: true
+    joints:
+      - joint1
+      - joint2
+      - joint3
+      - joint4
+
+  gripper_controller:
+    # 对应 ros2_controllers.yaml 中的控制器名称
+    action_ns: follow_joint_trajectory
+    type: FollowJointTrajectory
+    default: true
+    joints:
+      - finger_left_joint
+      - finger_right_joint

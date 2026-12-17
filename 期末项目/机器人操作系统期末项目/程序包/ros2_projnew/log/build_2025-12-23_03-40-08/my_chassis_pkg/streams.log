@@ -1,0 +1,56 @@
+[0.006s] Invoking command in '/home/jzc/ros2_projnew/build/my_chassis_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jzc/ros2_projnew/build/my_chassis_pkg -- -j24 -l24
+[0.021s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.086s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.102s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.103s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.106s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.111s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.117s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.133s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.134s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.203s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.227s] -- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)
+[0.240s] -- Found xacro: 2.1.1 (/opt/ros/humble/share/xacro/cmake)
+[0.240s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.276s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.276s] -- Added test 'lint_cmake' to check CMake code style
+[0.276s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.278s] -- Added test 'xmllint' to check XML markup files
+[0.278s] -- Configuring done
+[0.281s] -- Generating done
+[0.282s] -- Build files have been written to: /home/jzc/ros2_projnew/build/my_chassis_pkg
+[0.298s] Invoked command in '/home/jzc/ros2_projnew/build/my_chassis_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jzc/ros2_projnew/build/my_chassis_pkg -- -j24 -l24
+[0.304s] Invoking command in '/home/jzc/ros2_projnew/build/my_chassis_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jzc/ros2_projnew/build/my_chassis_pkg
+[0.309s] -- Install configuration: ""
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/launch
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/launch/navigation.launch.py
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/launch/online_mapping.launch.py
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/launch/gazebo.launch.py
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/launch/display.launch.py
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/urdf
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/urdf/zhuaqv
+[0.309s] -- Installing: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/urdf/my_robot.urdf.xacro
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/urdf/guding
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/worlds
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/worlds/my_map.world
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/worlds/teacher_map.world
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/maps
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/maps/my_map.yaml
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/maps/teacher_map.yaml
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/maps/my_map.png
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/maps/teacher_map.png
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/config
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/config/nav2_params.yaml
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/share/my_chassis_pkg/config/ros2_controllers_yaml
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/lib/my_chassis_pkg/autonomous_nav.py
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/lib/my_chassis_pkg/manual_control.py
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/lib/my_chassis_pkg/voice_control.py
+[0.309s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/lib/my_chassis_pkg/gesture_control.py
+[0.310s] -- Up-to-date: /home/jzc/ros2_projnew/install/my_chassis_pkg/lib/my_chassis_pkg/arm_controller.py
+[0.310s] [31mCMake Error at cmake_install.cmake:56 (file):
+[0.310s]   file INSTALL cannot find
+[0.310s]   "/home/jzc/ros2_projnew/src/my_chassis_pkg/scripts/autonomous_grab.py": No
+[0.310s]   such file or directory.
+[0.310s] 
+[0.310s] [0m
+[0.310s] Invoked command in '/home/jzc/ros2_projnew/build/my_chassis_pkg' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jzc/ros2_projnew/build/my_chassis_pkg
